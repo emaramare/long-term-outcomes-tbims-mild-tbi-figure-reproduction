@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.vendor/
+.cache/
+.mplconfig/
+
+# OS / editor
+.DS_Store
+
+# Local caches created by the copied scripts
+.mplconfig_phase4/
+.mplconfig_phase5/
+.mplconfig_phase8/
+.cache_phase4/
+.cache_phase5/
+.cache_phase8/
+
+# Restricted raw TBIMS data
+data/raw/TBIMS_Raw_Database/TBIMS Data Dictionary.docx
+data/raw/TBIMS_Raw_Database/TBIMS_Raw_Data/*
+data/raw/TBIMS_Raw_Database/TBIMS_Raw_Code/*
+!data/raw/TBIMS_Raw_Database/TBIMS_Raw_Data/.gitkeep
+!data/raw/TBIMS_Raw_Database/TBIMS_Raw_Code/.gitkeep
+
+# Generated processed datasets
+data/processed/*
+data/processed_repositioned/*
+data/processed_reframing_extension/*
+!data/processed/.gitkeep
+!data/processed_repositioned/.gitkeep
+!data/processed_reframing_extension/.gitkeep
+
+# Generated outputs and figures
+outputs/*
+figures/generated/*
+figures/manuscript_targets/*
+paper/final_package/*
+paper/
+!outputs/.gitkeep
+!figures/generated/.gitkeep
+!figures/manuscript_targets/.gitkeep

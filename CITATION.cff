@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this figure reproduction package, please cite the associated manuscript and update the author metadata below before public release."
+title: "TBIMS mild-TBI figure reproduction package"
+type: software
+version: 0.1.0
+authors:
+  - given-names: "Author"
+    family-names: "Details To Be Completed"
+license: MIT
